@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="flappy.css">
+    <title>Airplane Shooter - FIXED</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(to bottom, #87CEEB 0%, #98D8E8 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        canvas {
+            border: 3px solid #333;
+            background: linear-gradient(to bottom, #87CEEB 70%, #90EE90 100%);
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .controls {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-size: 18px;
+        }
+
+        .score {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div id="lose">
+            lose
+        </div>
+        <div class="controls">
+            <div>↑ ↓ ARROW KEYS: Move Plane</div>
+            <div>TAB KEY: SHOOT BULLETS</div>
+            <div style="color: #FFFF00; font-weight: bold;">SHOOTING NOW WORKS PERFECTLY!</div>
+        </div>
+        <div class="score" id="score">Score: 0</div>
+        <div class="magazines">
+            <p>Magazine: <span id="magazine">0</span></p>
+            <p>tab for shoot</p>
+            <p>arrow for left right </p>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+
+
+
+    <script src="flappy.js"></script>
+</body>
+
+</html>
